@@ -1,9 +1,9 @@
-## Plugin Error Codes and Potential Solutions
+# Plugin Error Codes and Potential Solutions
 
 * [2007: Orchestration aspects jar file null.](#2007-orchestration-aspects-jar-file-null-check-buildgradle-configuration)
 * [1007: Detected Gradle Version](#1007-detected-gradle-version-abc-version-xyz-required)
 
-#### 2007, Orchestration aspects jar file null. Check build.gradle configuration.
+## 2007, Orchestration aspects jar file null. Check build.gradle configuration.
 The 2007 error code is indicative of three possible problems: 
 
 * A corrupt gradle cache
@@ -27,7 +27,7 @@ If the above solutions do not solve the problem please confirm your firewall all
 If the gradle cache solutions do not solve the problem and the firewall is open please open a support ticket
 by emailing [support](mailto:onesupport@thunderhead.com).
 
-#### 1007, Detected gradle version: {a.b.c}. Version {x.y.z} required.
+## 1007, Detected gradle version: {a.b.c}. Version {x.y.z} required.
 The 1007 error code is indicative of using an incompatible version of gradle in a gradle project that uses the Orchestration Plugin.
 
 The Orchestration Plugin is compiled against a specific version of gradle and requires certain APIs to be available at runtime.
