@@ -1,5 +1,8 @@
 ## Plugin Error Codes and Potential Solutions
 
+* [2007: Orchestration aspects jar file null.](#2007-orchestration-aspects-jar-file-null-check-buildgradle-configuration)
+* [1007: Detected Gradle Version](1007-detected-gradle-version-abc-version-xyz-required)
+
 #### 2007, Orchestration aspects jar file null. Check build.gradle configuration.
 The 2007 error code is indicative of three possible problems: 
 
