@@ -2,7 +2,12 @@ Thunderhead Gradle Plugin for augmenting an Android Application at build time.
 
 Requires Gradle 5.2.1+
 
-### Apply to project
+* [Installation](#installation)
+* [Api](#api)
+
+# Installation
+
+## Apply to project
 
 - Using the `plugins` DSL
   - Kotlin Script
@@ -62,7 +67,8 @@ Requires Gradle 5.2.1+
     apply plugin: 'com.thunderhead.android.orchestration-plugin'
     ```
 
-### DSL API Reference
+# API
+## Gradle DSL API Reference
   - Kotlin Script
   
 ```kotlin
